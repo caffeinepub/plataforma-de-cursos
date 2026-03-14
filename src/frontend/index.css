@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/assets/fonts/BricolageGrotesque.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/assets/fonts/PlusJakartaSans.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.98 0.005 240;
+    --foreground: 0.15 0.02 255;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 255;
+    --primary: 0.42 0.18 265;
+    --primary-foreground: 0.99 0 0;
+    --secondary: 0.94 0.02 255;
+    --secondary-foreground: 0.3 0.06 265;
+    --muted: 0.94 0.01 240;
+    --muted-foreground: 0.52 0.03 255;
+    --accent: 0.75 0.18 65;
+    --accent-foreground: 0.15 0.02 255;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.02 255;
+    --input: 0.88 0.02 255;
+    --ring: 0.42 0.18 265;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.42 0.18 265;
+    --chart-4: 0.75 0.18 65;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.15 0.04 265;
+    --sidebar-foreground: 0.9 0.02 255;
+    --sidebar-primary: 0.75 0.18 65;
+    --sidebar-primary-foreground: 0.15 0.02 255;
+    --sidebar-accent: 0.25 0.05 265;
+    --sidebar-accent-foreground: 0.9 0.02 255;
+    --sidebar-border: 0.25 0.04 265;
+    --sidebar-ring: 0.42 0.18 265;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
